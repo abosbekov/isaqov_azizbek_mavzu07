@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3a6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient><radialGradient id="r"><stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient></defs>
+<circle cx="210" cy="210" r="200" fill="url(#r)"/>
+<g stroke="#24314f" stroke-width="2"><line x1="60" y1="90" x2="210" y2="210"/><line x1="360" y1="80" x2="210" y2="210"/><line x1="50" y1="320" x2="210" y2="210"/><line x1="370" y1="330" x2="210" y2="210"/><line x1="210" y1="20" x2="210" y2="210"/><line x1="60" y1="90" x2="210" y2="20"/><line x1="360" y1="80" x2="370" y2="330"/><line x1="50" y1="320" x2="370" y2="330"/></g>
+<g fill="#22d3a6"><circle cx="60" cy="90" r="9"/><circle cx="360" cy="80" r="9"/><circle cx="50" cy="320" r="9"/><circle cx="370" cy="330" r="9"/><circle cx="210" cy="20" r="9"/></g>
+<path d="M210 105 135 135v55c0 48 32 84 75 97 43-13 75-49 75-97v-55z" fill="url(#g)"/>
+<rect x="180" y="190" width="60" height="48" rx="8" fill="#0b1220"/><path d="M192 190v-15a18 18 0 0 1 36 0v15" fill="none" stroke="#0b1220" stroke-width="10"/><circle cx="210" cy="212" r="7" fill="#22d3a6"/><rect x="207" y="214" width="6" height="14" fill="#22d3a6"/>
+<text x="210" y="400" text-anchor="middle" font-family="Segoe UI,Arial" font-size="18" fill="#9aa8c4">CyberSec Andijon 2027</text></svg>
